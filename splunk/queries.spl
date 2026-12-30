@@ -1,0 +1,12 @@
+# Verify internal Splunk logs
+index="_internal"
+
+# Verify forwarded Linux host ingestion
+index="main" | stats count by host
+
+# D3FEND / Controls Gap Analysis (requires uploaded lookup CSVs)
+| inputlookup d3fend_techniques.csv
+| lookup controls_inventory.csv d3_id OUTPUT control_name
+| stats values(control_name) as controls count(control_name) as control_count by d3_category d3_id d3_technique description
+| eval coverage=if(control_count>0, "Covered", "Gap")
+| table d3_category d3_id d3_technique description controls control_count coverage

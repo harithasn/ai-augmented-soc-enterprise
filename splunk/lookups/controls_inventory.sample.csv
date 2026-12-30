@@ -1,0 +1,6 @@
+d3_id,control_name
+D3-EALW,Application Control - Legacy
+D3-EALW,EDR Policy - App Allowlisting
+D3-NETF,Firewall - East/West
+D3-NETF,Secure DNS Resolver
+D3-FIM,Sysmon + FIM Rules

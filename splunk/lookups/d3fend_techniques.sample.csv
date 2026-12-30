@@ -1,0 +1,4 @@
+d3_category,d3_id,d3_technique,description
+Execution Isolation,D3-EALW,Executable Allowlisting,Allow only trusted programs to run
+Network Isolation,D3-NETF,Network Traffic Filtering,Block or allow network traffic by policy
+Platform Monitoring,D3-FIM,File Integrity Monitoring,Detect important file changes

@@ -1,0 +1,19 @@
+# Python / venv
+venv/
+__pycache__/
+*.pyc
+
+# Downloaded installers & large archives
+*.rpm
+*.deb
+*.tgz
+*.tar.gz
+*.zip
+
+# Cloned third-party repos
+logai/
+Shuffle/
+
+# Local logs & secrets
+*.log
+.env
