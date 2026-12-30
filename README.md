@@ -1,6 +1,6 @@
 # AI-Augmented SOC Implementation for Enterprise Threat Detection and Response
 
-Course-end cybersecurity project by **Haritha S Nair** (`harithasarachandran@gmail.com`), implementing a mini Security Operations Center (SOC) that combines **Splunk Enterprise (SIEM)**, **Zeek (Network Monitoring)**, **Salesforce LogAI (AI-based Log Analysis)**, **Shuffle (SOAR)**, and **MITRE ATT&CK / D3FEND control mapping** across isolated Windows Server 2022 and Ubuntu Linux VMs.
+Course-end cybersecurity project by **Haritha S Nair** (`nairharithagit@gmail.com`), implementing a mini Security Operations Center (SOC) that combines **Splunk Enterprise (SIEM)**, **Zeek (Network Monitoring)**, **Salesforce LogAI (AI-based Log Analysis)**, **Shuffle (SOAR)**, and **MITRE ATT&CK / D3FEND control mapping** across isolated Windows Server 2022 and Ubuntu Linux VMs.
 
 ## Architecture Overview
 
